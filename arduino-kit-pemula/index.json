@@ -4,5 +4,125 @@
     "judul": "01 - LED Berkedip",
     "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\01-led-berkedip.mdx",
     "hex": "01-led-berkedip.hex"
+  },
+  {
+    "id": "02-8-x-led",
+    "judul": "02 - 8 x LED",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\02-8-x-led.mdx",
+    "hex": "02-8-x-led.hex"
+  },
+  {
+    "id": "03-lampu-lalu-lintas-interaktif",
+    "judul": "03 - Lampu Lalu Lintas Interaktif",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\03-lampu-lalu-lintas-interaktif.mdx",
+    "hex": "03-lampu-lalu-lintas-interaktif.hex"
+  },
+  {
+    "id": "04-lampu-tidur",
+    "judul": "04 - Lampu Tidur",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\04-lampu-tidur.mdx",
+    "hex": "04-lampu-tidur.hex"
+  },
+  {
+    "id": "05-lampu-otomatis",
+    "judul": "05 - Lampu Otomatis",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\05-lampu-otomatis.mdx",
+    "hex": "05-lampu-otomatis.hex"
+  },
+  {
+    "id": "06-lampu-malam-rgb",
+    "judul": "06 - Lampu Malam RGB",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\06-lampu-malam-rgb.mdx",
+    "hex": "06-lampu-malam-rgb.hex"
+  },
+  {
+    "id": "07-buzzer",
+    "judul": "07 - Buzzer",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\07-buzzer.mdx",
+    "hex": "07-buzzer.hex"
+  },
+  {
+    "id": "08-piano-digital",
+    "judul": "08 - Piano Digital",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\08-piano-digital.mdx",
+    "hex": "08-piano-digital.hex"
+  },
+  {
+    "id": "09-motor-servo",
+    "judul": "09 - Motor Servo",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\09-motor-servo.mdx",
+    "hex": "09-motor-servo.hex"
+  },
+  {
+    "id": "10-sensor-dht11",
+    "judul": "10 - Sensor DHT11",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\10-sensor-dht11.mdx",
+    "hex": "10-sensor-dht11.hex"
+  },
+  {
+    "id": "11-indikator-suhu",
+    "judul": "11 - Indikator Suhu",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\11-indikator-suhu.mdx",
+    "hex": "11-indikator-suhu.hex"
+  },
+  {
+    "id": "12-sensor-jarak",
+    "judul": "12 - Sensor Jarak",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\12-sensor-jarak.mdx",
+    "hex": "12-sensor-jarak.hex"
+  },
+  {
+    "id": "13-alarm-parkir",
+    "judul": "13 - Alarm Parkir",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\13-alarm-parkir.mdx",
+    "hex": "13-alarm-parkir.hex"
+  },
+  {
+    "id": "14-pengendali-relay-2019-09",
+    "judul": "14 - Pengendali Relay",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\14-pengendali-relay-2019-09.mdx",
+    "hex": "14-pengendali-relay-2019-09.hex"
+  },
+  {
+    "id": "14-pengendali-relay-2019-10",
+    "judul": "14 - Pengendali Relay",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\14-pengendali-relay-2019-10.mdx",
+    "hex": "14-pengendali-relay-2019-10.hex"
+  },
+  {
+    "id": "15-lcd-helloworld",
+    "judul": "15 - LCD HelloWorld",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\15-lcd-helloworld.mdx",
+    "hex": "15-lcd-helloworld.hex"
+  },
+  {
+    "id": "16-termometer-digital",
+    "judul": "16 - Termometer Digital",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\16-termometer-digital.mdx",
+    "hex": "16-termometer-digital.hex"
+  },
+  {
+    "id": "17-meteran-digital",
+    "judul": "17 - Meteran Digital",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\17-meteran-digital.mdx",
+    "hex": "17-meteran-digital.hex"
+  },
+  {
+    "id": "18-game-simon-says",
+    "judul": "18 - Game Simon Says",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\18-game-simon-says.mdx",
+    "hex": "18-game-simon-says.hex"
+  },
+  {
+    "id": "19-game-tebak-kata",
+    "judul": "19 - Game Tebak Kata",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\19-game-tebak-kata.mdx",
+    "hex": "19-game-tebak-kata.hex"
+  },
+  {
+    "id": "20-kunci-pengaman-ultrasonik",
+    "judul": "20 - Kunci Pengaman Ultrasonik",
+    "artikel": "src\\content\\docs\\tutorials\\arduino-kit-pemula\\20-kunci-pengaman-ultrasonik.mdx",
+    "hex": "20-kunci-pengaman-ultrasonik.hex"
   }
 ]
