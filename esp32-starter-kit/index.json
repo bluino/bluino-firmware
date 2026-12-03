@@ -1,0 +1,63 @@
+[
+  {
+    "id": "bab-42-p1-hello-wifi",
+    "judul": "Program 1: Hello WiFi",
+    "artikel": "src\\content\\docs\\tutorials\\esp32-starter-kit\\08-wifi-web\\bab-42.mdx",
+    "perlu_config": false,
+    "wifi_default": true,
+    "isian": [
+      "ssid",
+      "pass"
+    ],
+    "bin": "bab-42-p1-hello-wifi.bin",
+    "manifest": "bab-42-p1-hello-wifi.manifest.json"
+  },
+  {
+    "id": "bab-42-p2-koneksi-tangguh",
+    "judul": "Program 2: Koneksi Tangguh dengan LED Status",
+    "artikel": "src\\content\\docs\\tutorials\\esp32-starter-kit\\08-wifi-web\\bab-42.mdx",
+    "perlu_config": false,
+    "wifi_default": true,
+    "isian": [
+      "ssid",
+      "pass"
+    ],
+    "bin": "bab-42-p2-koneksi-tangguh.bin",
+    "manifest": "bab-42-p2-koneksi-tangguh.manifest.json"
+  },
+  {
+    "id": "bab-42-p3-pemindai-wifi",
+    "judul": "Program 3: Pemindai Jaringan WiFi",
+    "artikel": "src\\content\\docs\\tutorials\\esp32-starter-kit\\08-wifi-web\\bab-42.mdx",
+    "perlu_config": false,
+    "wifi_default": true,
+    "isian": [
+      "ssid"
+    ],
+    "bin": "bab-42-p3-pemindai-wifi.bin",
+    "manifest": "bab-42-p3-pemindai-wifi.manifest.json"
+  },
+  {
+    "id": "bab-42-p4-jam-internet",
+    "judul": "Program 4: Jam Internet dan Log Suhu Bertanda Waktu",
+    "artikel": "src\\content\\docs\\tutorials\\esp32-starter-kit\\08-wifi-web\\bab-42.mdx",
+    "perlu_config": false,
+    "wifi_default": true,
+    "isian": [
+      "ssid",
+      "pass"
+    ],
+    "bin": "bab-42-p4-jam-internet.bin",
+    "manifest": "bab-42-p4-jam-internet.manifest.json"
+  },
+  {
+    "id": "bab-42-p5-wifi-lewat-serial",
+    "judul": "Program 5: Ganti WiFi Lewat Serial Monitor",
+    "artikel": "src\\content\\docs\\tutorials\\esp32-starter-kit\\08-wifi-web\\bab-42.mdx",
+    "perlu_config": false,
+    "wifi_default": false,
+    "isian": [],
+    "bin": "bab-42-p5-wifi-lewat-serial.bin",
+    "manifest": "bab-42-p5-wifi-lewat-serial.manifest.json"
+  }
+]
