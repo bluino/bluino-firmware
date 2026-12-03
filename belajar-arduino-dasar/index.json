@@ -1,0 +1,68 @@
+[
+  {
+    "id": "7-segment",
+    "judul": "7-Segment",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\7-segment.mdx",
+    "hex": "7-segment.hex"
+  },
+  {
+    "id": "led-berjalan",
+    "judul": "LED Berjalan",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\led-berjalan.mdx",
+    "hex": "led-berjalan.hex"
+  },
+  {
+    "id": "led-berkedip",
+    "judul": "LED Berkedip",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\led-berkedip.mdx",
+    "hex": "led-berkedip.hex"
+  },
+  {
+    "id": "led-rgb-berkedip",
+    "judul": "LED RGB Berkedip",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\led-rgb-berkedip.mdx",
+    "hex": "led-rgb-berkedip.hex"
+  },
+  {
+    "id": "membaca-potensiometer",
+    "judul": "Membaca Potensiometer",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\membaca-potensiometer.mdx",
+    "hex": "membaca-potensiometer.hex"
+  },
+  {
+    "id": "membaca-sensor-cahaya",
+    "judul": "Membaca Sensor Cahaya",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\membaca-sensor-cahaya.mdx",
+    "hex": "membaca-sensor-cahaya.hex"
+  },
+  {
+    "id": "membaca-sensor-suhu",
+    "judul": "Membaca Sensor Suhu",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\membaca-sensor-suhu.mdx",
+    "hex": "membaca-sensor-suhu.hex"
+  },
+  {
+    "id": "membunyikan-buzzer",
+    "judul": "Membunyikan Buzzer",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\membunyikan-buzzer.mdx",
+    "hex": "membunyikan-buzzer.hex"
+  },
+  {
+    "id": "mengendalikan-motor-servo",
+    "judul": "Mengendalikan Motor Servo",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\mengendalikan-motor-servo.mdx",
+    "hex": "mengendalikan-motor-servo.hex"
+  },
+  {
+    "id": "mengendalikan-relay",
+    "judul": "Mengendalikan Relay",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\mengendalikan-relay.mdx",
+    "hex": "mengendalikan-relay.hex"
+  },
+  {
+    "id": "push-button",
+    "judul": "Push Button",
+    "artikel": "src\\content\\docs\\tutorials\\belajar-arduino-dasar\\push-button.mdx",
+    "hex": "push-button.hex"
+  }
+]
