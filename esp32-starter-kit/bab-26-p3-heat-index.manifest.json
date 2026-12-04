@@ -1,0 +1,31 @@
+{
+  "name": "Program 3: Kalkulator Heat Index",
+  "version": "1.0",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "_shared/bootloader-6a09435a.bin",
+          "offset": 4096
+        },
+        {
+          "path": "_shared/partitions-6d91ae08.bin",
+          "offset": 32768
+        },
+        {
+          "path": "_shared/boot_app0-6d36151f.bin",
+          "offset": 57344
+        },
+        {
+          "path": "bab-26-p3-heat-index.bin",
+          "offset": 65536
+        }
+      ]
+    }
+  ],
+  "bluino": {
+    "app": "bab-26-p3-heat-index.bin"
+  }
+}

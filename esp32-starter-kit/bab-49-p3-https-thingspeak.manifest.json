@@ -1,0 +1,59 @@
+{
+  "name": "Menjalankan Program",
+  "version": "1.0",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "_shared/bootloader-6a09435a.bin",
+          "offset": 4096
+        },
+        {
+          "path": "_shared/partitions-6d91ae08.bin",
+          "offset": 32768
+        },
+        {
+          "path": "_shared/boot_app0-6d36151f.bin",
+          "offset": 57344
+        },
+        {
+          "path": "bab-49-p3-https-thingspeak.bin",
+          "offset": 65536
+        }
+      ]
+    }
+  ],
+  "bluino": {
+    "app": "bab-49-p3-https-thingspeak.bin",
+    "fields": [
+      {
+        "key": "ssid",
+        "label": "WiFi SSID",
+        "secret": false,
+        "required": false,
+        "default": "Bluino_Wifi"
+      },
+      {
+        "key": "pass",
+        "label": "WiFi password",
+        "secret": true,
+        "required": false,
+        "default": "12345678"
+      },
+      {
+        "key": "kunci_api",
+        "label": "Kunci Api",
+        "secret": true,
+        "required": true,
+        "default": "KUNCI_API_KAMU"
+      }
+    ],
+    "nvs": {
+      "namespace": "bluino",
+      "offset": 36864,
+      "size": 20480
+    }
+  }
+}
