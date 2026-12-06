@@ -7,7 +7,7 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "_shared/bootloader-6a09435a.bin",
+          "path": "_shared/bootloader-6fe7d18c.bin",
           "offset": 4096
         },
         {
